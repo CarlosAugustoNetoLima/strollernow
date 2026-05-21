@@ -1,0 +1,15 @@
+{
+  "$schema": "https://schema.tolgee.io",
+  "projectId": 31602,
+  "apiUrl": "https://app.tolgee.io",
+  "patterns": ["./src/**/*.{ts,tsx,js,jsx}"],
+  "push": {
+    "languages": ["pt"],
+    "forceMode": "KEEP",
+    "tagNewKeys": ["draft"]
+  },
+  "pull": {
+    "path": "./src/features/i18n/locales",
+    "format": "JSON_TOLGEE"
+  }
+}

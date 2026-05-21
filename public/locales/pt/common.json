@@ -1,0 +1,12 @@
+{
+  "app": {
+    "name": "Stroller Now",
+    "tagline": "Aluguel de carrinhos de bebê em Orlando"
+  },
+  "nav": {
+    "home": "Início",
+    "catalog": "Carrinhos",
+    "about": "Sobre",
+    "contact": "Contato"
+  }
+}

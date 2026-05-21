@@ -1,0 +1,443 @@
+{
+  "about": {
+    "coverage": {
+      "body": "International Drive, Lake Buena Vista, Kissimmee, Disney resorts, Universal area, and all major hotels.",
+      "title": "We deliver across Orlando"
+    },
+    "cta": "Start your reservation",
+    "eyebrow": "About Stroller Now",
+    "mission": "We make it effortless for parents to enjoy Orlando without lugging gear across the country. From compact strollers approved for theme parks to beach essentials, our fleet is ready when you land.",
+    "reason1": {
+      "body": "Top brands like Zoe, Baby Jogger and BOB — maintained to factory standards.",
+      "title": "Premium fleet"
+    },
+    "reason2": {
+      "body": "Every product is UVC-sanitized between rentals. Safer for your baby.",
+      "title": "Hospital-grade sanitization"
+    },
+    "reason3": {
+      "body": "Free delivery to your Orlando hotel, Airbnb or resort. We pick up too.",
+      "title": "Delivered to you"
+    },
+    "reason4": {
+      "body": "Support in Portuguese, English and Spanish — whatever makes your trip easier.",
+      "title": "Brazilian-friendly service"
+    },
+    "title": "Built for families traveling to Orlando"
+  },
+  "cart": {
+    "empty": {
+      "body": "Add some gear to start your reservation.",
+      "cta": "Browse catalog",
+      "title": "Your cart is empty"
+    },
+    "quantity": {
+      "decrease": "Decrease",
+      "increase": "Increase"
+    },
+    "remove": {
+      "aria": "Remove from cart"
+    },
+    "summary": {
+      "checkout": "Proceed to checkout",
+      "continue": "Continue browsing",
+      "dates": "Rental dates",
+      "datesRequired": "Please select your rental dates to continue.",
+      "days": "{days} day(s)",
+      "title": "Summary"
+    },
+    "title": "Your Cart"
+  },
+  "catalog": {
+    "category": {
+      "all": "All products"
+    },
+    "demo": {
+      "body": "Showing mock products. Configure Booqable credentials to see live inventory.",
+      "title": "Demo mode"
+    },
+    "empty": "No products match your filters.",
+    "error": "Failed to load products. Please try again.",
+    "search": {
+      "aria": "Search products",
+      "placeholder": "Search products..."
+    },
+    "subtitle": "Pick your dates, choose your gear, get it delivered to your hotel.",
+    "title": "Our Fleet"
+  },
+  "checkout": {
+    "back": "Back to cart",
+    "customer": {
+      "title": "Your details"
+    },
+    "demo": {
+      "notice": "Demo mode: no real payment will be processed."
+    },
+    "error": {
+      "generic": "Something went wrong creating your reservation. Please try again."
+    },
+    "field": {
+      "delivery": "Delivery address (hotel, Airbnb, etc.)",
+      "delivery.placeholder": "Hotel name + room number, or full address",
+      "email": "Email",
+      "language": "Preferred language",
+      "name": "Full name",
+      "name.placeholder": "Maria Silva",
+      "notes": "Notes (optional)",
+      "notes.placeholder": "Anything we should know?",
+      "phone": "Phone (with country code)"
+    },
+    "submit": "Reserve and pay",
+    "submitting": "Processing…",
+    "summary": {
+      "duration": "Duration",
+      "from": "Pickup",
+      "till": "Return",
+      "title": "Reservation",
+      "total": "Total"
+    },
+    "title": "Checkout"
+  },
+  "checkoutSuccess": {
+    "body": "Thank you! We've received your reservation and will contact you with delivery details.",
+    "cta": "Back to homepage",
+    "delivery": {
+      "body": "Your gear will arrive at the address provided, sanitized and ready to use.",
+      "title": "Delivery to your stay"
+    },
+    "email": {
+      "body": "We sent a confirmation with payment instructions and next steps.",
+      "title": "Check your email"
+    },
+    "orderId": "Order ID",
+    "title": "Reservation confirmed!"
+  },
+  "datePicker": {
+    "error": {
+      "invalidFormat": "Use the format {format}",
+      "pastDate": "Dates cannot be in the past",
+      "returnBeforePickup": "Return date must be after the pickup date"
+    },
+    "pickup": "Pickup",
+    "return": "Return"
+  },
+  "dateRange": {
+    "from": "Pickup",
+    "till": "Return"
+  },
+  "faq": {
+    "can1": {
+      "a": "Free cancellation up to 48 hours before your pickup date. Cancellations within 48 hours are charged 50% of the booking value. No-shows are charged in full.",
+      "q": "What is your cancellation policy?"
+    },
+    "cat": {
+      "cancellation": "Cancellation",
+      "delivery": "Delivery",
+      "other": "Other",
+      "payment": "Payment",
+      "reservation": "Reservations"
+    },
+    "del1": {
+      "a": "We deliver to all major Orlando hotels, Disney resorts, Universal area, Kissimmee, Lake Buena Vista, International Drive, and Airbnbs within the Greater Orlando area. Delivery is included in the rental price.",
+      "q": "Where do you deliver?"
+    },
+    "del2": {
+      "a": "Not necessarily. Most hotels accept package handoff at the bell desk. For Airbnbs we can coordinate a contactless drop-off with you in advance.",
+      "q": "Do I need to be present at pickup and return?"
+    },
+    "eyebrow": "FAQ",
+    "oth1": {
+      "a": "Yes. Our compact strollers (Zoe, Baby Jogger City Tour) meet Disney, Universal and SeaWorld dimensions, and the Zoe Tour fits airplane overhead bins on most US airlines.",
+      "q": "Are the strollers approved for theme parks and airplanes?"
+    },
+    "oth2": {
+      "a": "Yes! Our team supports Portuguese, English and Spanish. WhatsApp, email and phone are all available in any of these languages.",
+      "q": "Do you speak Portuguese?"
+    },
+    "pay1": {
+      "a": "After confirming your reservation you receive a secure Stripe payment link by email. We accept all major credit cards (Visa, Mastercard, Amex). Your booking is held for 24 hours awaiting payment.",
+      "q": "How do I pay?"
+    },
+    "pay2": {
+      "a": "No security deposit is required for standard rentals. We trust our customers and only charge for genuine damage that goes beyond normal use.",
+      "q": "Is there a security deposit?"
+    },
+    "res1": {
+      "a": "We recommend booking at least 7 days before your trip to guarantee availability, especially during US holidays and school breaks. Last-minute requests are accepted when stock allows.",
+      "q": "How far in advance should I book?"
+    },
+    "res2": {
+      "a": "Yes — contact us by email or phone and we will adjust dates or items based on availability at no extra cost up to 48 hours before pickup.",
+      "q": "Can I change my reservation later?"
+    },
+    "subtitle": "Everything you need to know about renting baby gear with Stroller Now.",
+    "title": "Frequently asked questions"
+  },
+  "footer": {
+    "bottom": {
+      "faq": "Policies and FAQ"
+    },
+    "brand": {
+      "description": "Baby stroller and equipment rentals in Orlando. Serving Brazilian tourists with quality and convenience."
+    },
+    "company": {
+      "title": "Company"
+    },
+    "contact": {
+      "address": "Orlando, FL — Serving the entire region",
+      "hours": "Hours: Mon-Sat, 8am to 8pm",
+      "title": "Contact"
+    },
+    "copyright": "© {year} Stroller Now LLC. All rights reserved.",
+    "link": {
+      "company": {
+        "about": "About Us",
+        "contact": "Contact",
+        "faq": "FAQ",
+        "howItWorks": "How It Works"
+      },
+      "legal": {
+        "cancellation": "Cancellation Policy",
+        "privacy": "Privacy Policy",
+        "terms": "Terms of Service"
+      },
+      "products": {
+        "beach": "Beach Kit",
+        "carseat": "Car Seats",
+        "carseats": "Car Seats",
+        "double": "Double Strollers",
+        "mobility": "Scooters and Mobility",
+        "scooters": "Scooters and Mobility",
+        "single": "Single Strollers",
+        "strollers": "Strollers"
+      }
+    },
+    "products": {
+      "title": "Products"
+    }
+  },
+  "header": {
+    "cart": {
+      "aria": "Cart"
+    },
+    "cta": {
+      "reserve": "Reserve Now"
+    },
+    "logo": {
+      "alt": "Stroller Now"
+    },
+    "menu": {
+      "close": "Close menu",
+      "open": "Open menu"
+    }
+  },
+  "home": {
+    "benefits": {
+      "brands": {
+        "body": "Top names like Zoe, Baby Jogger and BOB — meticulously maintained to factory standards.",
+        "title": "Premium brands only"
+      },
+      "cancel": {
+        "body": "Plans change. Cancel up to 48 hours before pickup at no cost — no questions asked.",
+        "title": "Free cancellation"
+      },
+      "clean": {
+        "body": "Every item is UVC sanitized between rentals. Peace of mind for your baby, ready to use on arrival.",
+        "title": "Hospital-grade sanitization"
+      },
+      "delivery": {
+        "body": "We bring everything to your Orlando hotel, Airbnb or resort — free across the metro area.",
+        "title": "Free hotel delivery"
+      },
+      "lang": {
+        "body": "We speak Português, English and Español. Talk to us in your language — by chat, WhatsApp or phone.",
+        "title": "Multilingual support"
+      },
+      "light": {
+        "body": "Leave the strollers and car seats at home. Smaller luggage, lower fees, less stress at the airport.",
+        "title": "Travel light"
+      },
+      "subtitle": "Skip the hassle of bringing gear from home. We deliver clean, premium equipment to your hotel so your trip starts the moment you land.",
+      "title": "Why families choose Stroller Now"
+    },
+    "features": {
+      "card1": {
+        "body": "Fits perfectly in airplane overhead bins. Our YOYO lineup expands and collapses with a flick of the wrist.",
+        "title": "Ultra-Compact Fold"
+      },
+      "card2": {
+        "body": "Real-time tracking of your rental. Arrives sanitized and shrink-wrapped at your Orlando hotel resort instantly.",
+        "title": "Smart Delivery System"
+      },
+      "card3": {
+        "body": "No complex manuals. Scan the NFC tag on the handle for interactive AR instructions and direct priority support.",
+        "title": "Instant Setup"
+      },
+      "subtitle": "We redesigned the rental experience from the ground up. Every product in our fleet represents the pinnacle of mobility technology.",
+      "title": "Engineered for the Modern Parent."
+    },
+    "finalCta": {
+      "button": "Book your gear",
+      "subtitle": "Pick your travel dates and book your gear in minutes. We will have everything sanitized and waiting at your hotel.",
+      "title": "Ready for an easier trip?"
+    },
+    "fleet": {
+      "badge": "Active Fleet",
+      "cta": "View Complete Catalog",
+      "feature1": "FAA Approved Configurations",
+      "feature2": "UPF 50+ Sun Protection Canopies",
+      "feature3": "Hospital-grade UVC Sanitization",
+      "subtitle": "Choose from Single, Double, and specialized Travel Systems meticulously maintained to factory standards.",
+      "title": "Not just strollers. A complete mobility ecosystem."
+    },
+    "hero": {
+      "badge": "Intelligent Mobility",
+      "cta": {
+        "browse": "Browse without dates",
+        "howItWorks": "How it works",
+        "primary": "Explore Fleet",
+        "secondary": "View Tech Specs"
+      },
+      "image": {
+        "alt": "Premium Stroller Interface"
+      },
+      "label": {
+        "clean": {
+          "title": "Sanitized & Ready",
+          "value": "Hospital-grade UVC"
+        },
+        "delivery": {
+          "title": "Hotel Delivery",
+          "value": "Free across Orlando"
+        },
+        "safety": {
+          "title": "Safety Standard",
+          "value": "Military Grade"
+        },
+        "suspension": {
+          "title": "Suspension",
+          "value": "Active Sync"
+        }
+      },
+      "stat": {
+        "fold": "Auto-Fold",
+        "frame": "Carbon Frame",
+        "shock": "Shock Absorb"
+      },
+      "subtitle": "Experience the next generation of compact strollers. Aerospace-grade materials meets AI-driven ergonomic design. Orlando's premier rental experience.",
+      "title": {
+        "line1": "The Future of",
+        "line2": "Travel Gear"
+      }
+    },
+    "reserve": {
+      "cta": {
+        "empty": "Choose your dates",
+        "ready": "See available gear"
+      },
+      "delivery": "Free delivery to your Orlando hotel",
+      "hint": "No payment until you confirm. Free cancellation up to 48h before pickup.",
+      "nights": "{n} day(s)",
+      "pickup": "Pickup",
+      "return": "Return",
+      "subtitle": "Pick your dates to see availability and prices.",
+      "title": "When are you traveling?"
+    },
+    "stat": {
+      "families": "Families served",
+      "rating": "Google rating",
+      "sanitized": "Sanitized fleet"
+    }
+  },
+  "howItWorks": {
+    "cta": "Browse the fleet",
+    "eyebrow": "How it works",
+    "step1": {
+      "body": "Choose your pickup and return dates that match your trip itinerary.",
+      "title": "Pick your dates"
+    },
+    "step2": {
+      "body": "Browse our fleet of strollers, scooters, car seats and beach gear. Add what you need.",
+      "title": "Choose your gear"
+    },
+    "step3": {
+      "body": "Your gear arrives sanitized at your hotel, Airbnb or resort, ready to use.",
+      "title": "Receive at your hotel"
+    },
+    "step4": {
+      "body": "When your trip ends, we pick everything back up — no hassle, no surprise fees.",
+      "title": "Easy returns"
+    },
+    "stepLabel": "Step {n}",
+    "subtitle": "From booking to return, we make traveling with kids in Orlando effortless.",
+    "title": "Four simple steps"
+  },
+  "nav": {
+    "about": "About",
+    "contact": "Contact",
+    "faq": "FAQ",
+    "home": "Home",
+    "howItWorks": "How It Works",
+    "products": "Products",
+    "products.all": "All Products",
+    "products.all.desc": "Explore the full fleet — strollers, scooters, car seats, beach gear and more.",
+    "products.beach": "Beach Kit",
+    "products.beach.desc": "Beach umbrellas, coolers and sand toys — everything you need for Cocoa Beach or Clearwater.",
+    "products.browseCta": "Browse category",
+    "products.carseat": "Car Seats",
+    "products.carseat.desc": "FAA-approved car seats and boosters, sanitized between rentals and installed ready to roll.",
+    "products.double": "Double Strollers",
+    "products.mobility": "Scooters and Mobility",
+    "products.mobility.desc": "Mobility scooters and assistive equipment to keep the whole family moving across the parks.",
+    "products.others": "Others",
+    "products.others.desc": "Cribs, high chairs, baby monitors and other gear to make your stay feel like home.",
+    "products.single": "Single Strollers",
+    "products.single.desc": "Compact strollers approved for theme parks and airplane overhead bins. Light, foldable, ready for Orlando.",
+    "products.special": "Special Strollers"
+  },
+  "product": {
+    "added": "Added to cart",
+    "addToCart": "Add to cart",
+    "back": "Back",
+    "badge": {
+      "available": "Available",
+      "new": "New",
+      "popular": "Popular",
+      "unavailable": "Unavailable"
+    },
+    "cta": {
+      "details": "View details"
+    },
+    "notFound": {
+      "back": "Back to catalog",
+      "body": "We could not find this product.",
+      "title": "Product not found"
+    },
+    "price": {
+      "dayUnit": "day"
+    },
+    "quantity": "Quantity",
+    "quantity.decrease": "Decrease quantity",
+    "quantity.increase": "Increase quantity",
+    "total": {
+      "label": "Total for {days} day(s)"
+    }
+  },
+  "testimonials": {
+    "carmen": {
+      "quote": "Excellent service in Spanish. Delivery was on time at our Lake Buena Vista hotel and the equipment was impeccable."
+    },
+    "eyebrow": "Trusted by families",
+    "james": {
+      "quote": "Booking was effortless. The gear was top quality and we didn't have to lug anything through customs. Worth every penny."
+    },
+    "maria": {
+      "quote": "The stroller was waiting at our hotel, sanitized and ready. We saved hours at the airport and our trip to Disney was so much lighter."
+    },
+    "subtitle": "Hear from parents who skipped the hassle and made their Orlando trip unforgettable.",
+    "title": "Loved by Orlando families",
+    "video": {
+      "placeholder": "Customer story"
+    }
+  }
+}

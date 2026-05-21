@@ -1,0 +1,440 @@
+{
+  "about": {
+    "coverage": {
+      "body": "International Drive, Lake Buena Vista, Kissimmee, complejos Disney, zona Universal y los principales hoteles.",
+      "title": "Entregamos en todo Orlando"
+    },
+    "cta": "Iniciar la reserva",
+    "eyebrow": "Acerca de Stroller Now",
+    "mission": "Hacemos que los padres disfruten de Orlando sin esfuerzo y sin tener que cargar con el equipaje por todo el país. Desde cochecitos compactos homologados para parques temáticos hasta artículos esenciales para la playa, nuestra flota estará lista cuando aterrices.",
+    "reason1": {
+      "body": "Las mejores marcas como Zoe, Baby Jogger y BOB - mantenidas según los estándares de fábrica.",
+      "title": "Flota Premium"
+    },
+    "reason2": {
+      "body": "Todos los productos se desinfectan con UVC entre alquiler y alquiler. Más seguro para su bebé.",
+      "title": "Desinfección de grado hospitalario"
+    },
+    "reason3": {
+      "body": "Entrega gratuita en su hotel, Airbnb o resort de Orlando. También recogemos.",
+      "title": "Entregado a usted"
+    },
+    "reason4": {
+      "body": "Asistencia en portugués, inglés y español: lo que le facilite el viaje.",
+      "title": "Servicio acogedor para los brasileños"
+    },
+    "title": "Pensado para familias que viajan a Orlando"
+  },
+  "cart": {
+    "empty": {
+      "body": "Añade algún equipo para iniciar tu reserva.",
+      "cta": "Consultar el catálogo",
+      "title": "Su cesta está vacía"
+    },
+    "quantity": {
+      "decrease": "Disminuir",
+      "increase": "Aumentar"
+    },
+    "remove": {
+      "aria": "Eliminar de la cesta"
+    },
+    "summary": {
+      "checkout": "Pasar por caja",
+      "continue": "Seguir navegando",
+      "dates": "Fechas de alquiler",
+      "datesRequired": "Seleccione sus fechas de alquiler para continuar.",
+      "days": "{days} día(s)",
+      "title": "Resumen"
+    },
+    "title": "Su cesta"
+  },
+  "catalog": {
+    "category": {
+      "all": "Todos los productos"
+    },
+    "demo": {
+      "body": "Mostrar productos simulados. Configurar las credenciales de Booqable para ver el inventario en vivo.",
+      "title": "Modo demostración"
+    },
+    "empty": "Ningún producto coincide con sus filtros.",
+    "error": "No se han podido cargar los productos. Por favor, inténtelo de nuevo.",
+    "search": {
+      "aria": "Buscar productos",
+      "placeholder": "Buscar productos..."
+    },
+    "subtitle": "Elija sus fechas, elija su equipo y recíbalo en su hotel.",
+    "title": "Nuestra flota"
+  },
+  "checkout": {
+    "back": "Volver a la cesta",
+    "customer": {
+      "title": "Tus datos"
+    },
+    "demo": {
+      "notice": "Modo demo: no se procesará ningún pago real."
+    },
+    "error": {
+      "generic": "Algo ha ido mal al crear su reserva. Por favor, inténtelo de nuevo."
+    },
+    "field": {
+      "delivery": "Dirección de entrega (hotel, Airbnb, etc.)",
+      "delivery.placeholder": "Nombre del hotel + número de habitación, o dirección completa",
+      "email": "Correo electrónico",
+      "language": "Lengua preferida",
+      "name": "Nombre y apellidos",
+      "name.placeholder": "María Silva",
+      "notes": "Notas (opcional)",
+      "notes.placeholder": "¿Algo que debamos saber?",
+      "phone": "Teléfono (con código de país)"
+    },
+    "submit": "Reservar y pagar",
+    "submitting": "Procesando...",
+    "summary": {
+      "duration": "Duración",
+      "from": "Recogida",
+      "till": "Devolución",
+      "title": "Reserva",
+      "total": "Total"
+    },
+    "title": "Pedido"
+  },
+  "checkoutSuccess": {
+    "body": "Gracias. Hemos recibido su reserva y nos pondremos en contacto con usted con los detalles de la entrega.",
+    "cta": "Volver a la página de inicio",
+    "delivery": {
+      "body": "Su equipo llegará a la dirección indicada, desinfectado y listo para usar.",
+      "title": "Entrega en su estancia"
+    },
+    "email": {
+      "body": "Le enviamos una confirmación con las instrucciones de pago y los siguientes pasos.",
+      "title": "Compruebe su correo electrónico"
+    },
+    "orderId": "Número de pedido",
+    "title": "Reserva confirmada."
+  },
+  "datePicker": {
+    "error": {
+      "invalidFormat": "Use el formato {format}",
+      "pastDate": "Las fechas no pueden estar en el pasado",
+      "returnBeforePickup": "La fecha de devolución debe ser posterior a la de recogida"
+    },
+    "pickup": "Recogida",
+    "return": "Devolución"
+  },
+  "dateRange": {
+    "from": "Recogida",
+    "till": "Devolución"
+  },
+  "faq": {
+    "can1": {
+      "a": "Cancelación gratuita hasta 48 horas antes de la fecha de recogida. En caso de cancelación en menos de 48 horas, se cobrará el 50% del importe de la reserva. Si no se presenta, se le cobrará el importe íntegro.",
+      "q": "¿Cuál es su política de cancelación?"
+    },
+    "cat": {
+      "cancellation": "Anulación",
+      "delivery": "Entrega",
+      "other": "Otros",
+      "payment": "Pago",
+      "reservation": "Reservas"
+    },
+    "del1": {
+      "a": "Entregamos a todos los principales hoteles de Orlando, Disney resorts, Universal área, Kissimmee, Lake Buena Vista, International Drive, y Airbnbs dentro del área metropolitana de Orlando. La entrega está incluida en el precio del alquiler.",
+      "q": "¿Dónde hacen las entregas?"
+    },
+    "del2": {
+      "a": "No necesariamente. La mayoría de los hoteles aceptan la entrega de paquetes en la recepción. Para Airbnbs podemos coordinar una entrega sin contacto con usted por adelantado.",
+      "q": "¿Tengo que estar presente en la recogida y la devolución?"
+    },
+    "eyebrow": "PREGUNTAS FRECUENTES",
+    "oth1": {
+      "a": "Sí. Nuestros cochecitos compactos (Zoe, Baby Jogger City Tour) cumplen con las dimensiones de Disney, Universal y SeaWorld, y el Zoe Tour cabe en los compartimentos superiores de los aviones de la mayoría de las aerolíneas estadounidenses.",
+      "q": "¿Están homologados los cochecitos para parques de atracciones y aviones?"
+    },
+    "oth2": {
+      "a": "Sí. Nuestro equipo es compatible con portugués, inglés y español. WhatsApp, correo electrónico y teléfono están disponibles en cualquiera de estos idiomas.",
+      "q": "¿Habla portugués?"
+    },
+    "pay1": {
+      "a": "Tras confirmar su reserva, recibirá por correo electrónico un enlace de pago seguro de Stripe. Aceptamos las principales tarjetas de crédito (Visa, Mastercard, Amex). Su reserva se mantiene durante 24 horas a la espera del pago.",
+      "q": "¿Cómo se paga?"
+    },
+    "pay2": {
+      "a": "Los alquileres estándar no requieren fianza. Confiamos en nuestros clientes y solo cobramos por daños auténticos que vayan más allá del uso normal.",
+      "q": "¿Hay fianza?"
+    },
+    "res1": {
+      "a": "Recomendamos reservar con al menos 7 días de antelación para garantizar la disponibilidad, especialmente durante las vacaciones y las vacaciones escolares en Estados Unidos. Se aceptan solicitudes de última hora siempre que las existencias lo permitan.",
+      "q": "¿Con cuánta antelación debo reservar?"
+    },
+    "res2": {
+      "a": "Sí, póngase en contacto con nosotros por correo electrónico o por teléfono y ajustaremos las fechas o los artículos en función de la disponibilidad sin coste adicional hasta 48 horas antes de la recogida.",
+      "q": "¿Puedo cambiar mi reserva más tarde?"
+    },
+    "subtitle": "Todo lo que necesita saber sobre el alquiler de artículos para bebés con Stroller Now.",
+    "title": "Preguntas más frecuentes"
+  },
+  "footer": {
+    "bottom": {
+      "faq": "Políticas y FAQ"
+    },
+    "brand": {
+      "description": "Alquiler de cochecitos de bebé y equipos en Orlando. Sirviendo a los turistas brasileños con calidad y comodidad."
+    },
+    "company": {
+      "title": "Empresa"
+    },
+    "contact": {
+      "address": "Orlando, FL - Al servicio de toda la región",
+      "hours": "Horario: De lunes a sábado, de 8:00 a 20:00",
+      "title": "Póngase en contacto con"
+    },
+    "copyright": "© {year} Stroller Now LLC. Todos los derechos reservados.",
+    "link": {
+      "company": {
+        "about": "Quiénes somos",
+        "contact": "Póngase en contacto con",
+        "faq": "PREGUNTAS FRECUENTES",
+        "howItWorks": "Cómo funciona"
+      },
+      "legal": {
+        "cancellation": "Política de cancelación",
+        "privacy": "Política de privacidad",
+        "terms": "Condiciones de uso"
+      },
+      "products": {
+        "beach": "Kit de playa",
+        "carseat": "Asientos de coche",
+        "carseats": "Asientos de coche",
+        "double": "Cochecitos dobles",
+        "mobility": "Scooters y movilidad",
+        "scooters": "Scooters y movilidad",
+        "single": "Cochecitos individuales",
+        "strollers": "Cochecitos"
+      }
+    },
+    "products": {
+      "title": "Productos"
+    }
+  },
+  "header": {
+    "cart": {
+      "aria": "Carrito"
+    },
+    "cta": {
+      "reserve": "Reservar ahora"
+    },
+    "logo": {
+      "alt": "Cochecito Now"
+    },
+    "menu": {
+      "close": "Cerrar menú",
+      "open": "Abrir menú"
+    }
+  },
+  "home": {
+    "benefits": {
+      "brands": {
+        "body": "Marcas como Zoe, Baby Jogger y BOB — mantenidas meticulosamente según los estándares de fábrica.",
+        "title": "Solo marcas premium"
+      },
+      "cancel": {
+        "body": "Los planes cambian. Cancela hasta 48 horas antes de la recogida sin costo — sin preguntas.",
+        "title": "Cancelación gratuita"
+      },
+      "clean": {
+        "body": "Cada artículo se higieniza con UVC entre alquileres. Tranquilidad para tu bebé, listo para usar al llegar.",
+        "title": "Higienización hospitalaria"
+      },
+      "delivery": {
+        "body": "Llevamos todo a tu hotel, Airbnb o resort en Orlando — gratis en toda el área metropolitana.",
+        "title": "Entrega gratis en el hotel"
+      },
+      "lang": {
+        "body": "Hablamos Português, English y Español. Háblanos en tu idioma — por chat, WhatsApp o teléfono.",
+        "title": "Soporte multilingüe"
+      },
+      "light": {
+        "body": "Deja los cochecitos y sillas de auto en casa. Menos equipaje, menos tarifas, menos estrés en el aeropuerto.",
+        "title": "Viaja ligero"
+      },
+      "subtitle": "Olvídate de cargar equipos desde casa. Entregamos artículos premium higienizados en tu hotel para que tu viaje empiece al aterrizar.",
+      "title": "Por qué las familias eligen Stroller Now"
+    },
+    "features": {
+      "card1": {
+        "body": "Cabe perfectamente en los compartimentos superiores de los aviones. Nuestra línea YOYO se expande y se pliega con un movimiento de muñeca.",
+        "title": "Plegado ultracompacto"
+      },
+      "card2": {
+        "body": "Seguimiento en tiempo real de su alquiler. Llega desinfectado y retractilado a su hotel de Orlando al instante.",
+        "title": "Sistema de suministro inteligente"
+      },
+      "card3": {
+        "body": "Sin manuales complejos. Escanee la etiqueta NFC del asa para obtener instrucciones interactivas de RA y asistencia prioritaria directa.",
+        "title": "Configuración instantánea"
+      },
+      "subtitle": "Hemos rediseñado la experiencia de alquiler desde cero. Cada producto de nuestra flota representa la cúspide de la tecnología de movilidad.",
+      "title": "Diseñado para los padres modernos."
+    },
+    "finalCta": {
+      "button": "Reservar ahora",
+      "subtitle": "Elige las fechas de tu viaje y reserva en minutos. Dejamos todo higienizado y esperándote en tu hotel.",
+      "title": "¿Listo para un viaje más fácil?"
+    },
+    "fleet": {
+      "badge": "Flota activa",
+      "cta": "Ver el catálogo completo",
+      "feature1": "Configuraciones aprobadas por la FAA",
+      "feature2": "Toldos con protección solar UPF 50",
+      "feature3": "Desinfección UVC de grado hospitalario",
+      "subtitle": "Elija entre sistemas de viaje sencillos, dobles y especializados, meticulosamente mantenidos según los estándares de fábrica.",
+      "title": "No sólo cochecitos. Un completo ecosistema de movilidad."
+    },
+    "hero": {
+      "badge": "Movilidad inteligente",
+      "cta": {
+        "primary": "Explorar la flota",
+        "secondary": "Ver especificaciones técnicas"
+      },
+      "image": {
+        "alt": "Interfaz Premium para cochecitos"
+      },
+      "label": {
+        "clean": {
+          "title": "Higienizado y Listo",
+          "value": "UVC nivel hospitalario"
+        },
+        "delivery": {
+          "title": "Entrega en Hotel",
+          "value": "Gratis en Orlando"
+        },
+        "safety": {
+          "title": "Norma de seguridad",
+          "value": "Grado militar"
+        },
+        "suspension": {
+          "title": "Suspensión",
+          "value": "Sincronización activa"
+        }
+      },
+      "stat": {
+        "fold": "Auto-Fold",
+        "frame": "Cuadro de carbono",
+        "shock": "Absorción de impactos"
+      },
+      "subtitle": "Experimente la nueva generación de cochecitos compactos. Materiales de calidad aeroespacial y diseño ergonómico basado en inteligencia artificial. La mejor experiencia de alquiler de Orlando.",
+      "title": {
+        "line1": "El futuro de",
+        "line2": "Equipaje de viaje"
+      }
+    },
+    "reserve": {
+      "cta": {
+        "empty": "Elija sus fechas",
+        "ready": "Ver equipos disponibles"
+      },
+      "delivery": "Entrega gratuita en su hotel de Orlando",
+      "hint": "Sin pago hasta que confirme. Cancelación gratuita hasta 48h antes de la recogida.",
+      "nights": "{n} día(s)",
+      "pickup": "Recogida",
+      "return": "Devolución",
+      "subtitle": "Elija sus fechas para ver disponibilidad y precios.",
+      "title": "¿Cuándo viaja?"
+    },
+    "stat": {
+      "families": "Familias atendidas",
+      "rating": "Calificación Google",
+      "sanitized": "Flota higienizada"
+    }
+  },
+  "howItWorks": {
+    "cta": "Navegar por la flota",
+    "eyebrow": "Cómo funciona",
+    "step1": {
+      "body": "Elija las fechas de recogida y regreso que coincidan con el itinerario de su viaje.",
+      "title": "Elige tus fechas"
+    },
+    "step2": {
+      "body": "Navega por nuestra flota de cochecitos, scooters, sillas de coche y artículos de playa. Añade lo que necesites.",
+      "title": "Elige tu equipo"
+    },
+    "step3": {
+      "body": "Su equipo llega desinfectado a su hotel, Airbnb o complejo turístico, listo para usar.",
+      "title": "Recepción en su hotel"
+    },
+    "step4": {
+      "body": "Cuando termine su viaje, lo recogeremos todo, sin complicaciones ni gastos sorpresa.",
+      "title": "Devoluciones fáciles"
+    },
+    "stepLabel": "Paso {n}",
+    "subtitle": "Desde la reserva hasta la devolución, hacemos que viajar con niños en Orlando no suponga ningún esfuerzo.",
+    "title": "Cuatro sencillos pasos"
+  },
+  "nav": {
+    "about": "Acerca de",
+    "contact": "Póngase en contacto con",
+    "faq": "PREGUNTAS FRECUENTES",
+    "home": "Inicio",
+    "howItWorks": "Cómo funciona",
+    "products": "Productos",
+    "products.all": "Todos los productos",
+    "products.all.desc": "Explora toda la flota — cochecitos, scooters, sillas de auto, kit playa y más.",
+    "products.beach.desc": "Sombrillas, neveras y juguetes de playa — todo para Cocoa Beach o Clearwater.",
+    "products.browseCta": "Ver categoría",
+    "products.carseat": "Asientos de coche",
+    "products.carseat.desc": "Sillas de auto y elevadores aprobados por la FAA, higienizados entre alquileres y listos para usar.",
+    "products.double": "Cochecitos dobles",
+    "products.mobility": "Scooters y movilidad",
+    "products.mobility.desc": "Scooters de movilidad y equipos asistivos para que toda la familia se mueva por los parques.",
+    "products.others": "Otros",
+    "products.others.desc": "Cunas, tronas, monitores de bebé y otros artículos para que tu estancia se sienta como en casa.",
+    "products.single": "Cochecitos individuales",
+    "products.single.desc": "Cochecitos compactos aprobados en parques temáticos y compartimentos de avión. Ligeros, plegables, listos para Orlando.",
+    "products.special": "Cochecitos especiales"
+  },
+  "product": {
+    "added": "Añadido a la cesta",
+    "addToCart": "Añadir a la cesta",
+    "back": "Volver",
+    "badge": {
+      "available": "Disponible",
+      "new": "Nuevo",
+      "popular": "Popular",
+      "unavailable": "No disponible"
+    },
+    "cta": {
+      "details": "Ver detalles"
+    },
+    "notFound": {
+      "back": "Volver al catálogo",
+      "body": "No hemos podido encontrar este producto.",
+      "title": "Producto no encontrado"
+    },
+    "price": {
+      "dayUnit": "día"
+    },
+    "quantity": "Cantidad",
+    "quantity.decrease": "Disminuir la cantidad",
+    "quantity.increase": "Aumentar la cantidad",
+    "total": {
+      "label": "Total para {days} día(s)"
+    }
+  },
+  "testimonials": {
+    "carmen": {
+      "quote": "Servicio excelente en español. La entrega fue puntual en nuestro hotel de Lake Buena Vista y el equipamiento estaba impecable."
+    },
+    "eyebrow": "Confiado por familias",
+    "james": {
+      "quote": "Reservar fue muy fácil. El equipamiento era de primera calidad y no tuvimos que cargar nada por aduanas. Vale cada centavo."
+    },
+    "maria": {
+      "quote": "El cochecito estaba esperando en nuestro hotel, higienizado y listo. Ahorramos horas en el aeropuerto y nuestro viaje a Disney fue mucho más ligero."
+    },
+    "subtitle": "Escucha a padres que evitaron el lío y convirtieron su viaje a Orlando en algo inolvidable.",
+    "title": "Querido por familias de Orlando",
+    "video": {
+      "placeholder": "Historia de cliente"
+    }
+  }
+}

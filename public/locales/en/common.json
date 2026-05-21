@@ -1,0 +1,12 @@
+{
+  "app": {
+    "name": "Stroller Now",
+    "tagline": "Stroller rentals in Orlando"
+  },
+  "nav": {
+    "home": "Home",
+    "catalog": "Strollers",
+    "about": "About",
+    "contact": "Contact"
+  }
+}
